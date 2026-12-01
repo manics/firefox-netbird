@@ -1,4 +1,4 @@
-FROM docker.io/jlesage/firefox:v26.09.1
+FROM docker.io/jlesage/firefox:v26.11.3
 
 RUN apk add --no-cache netbird
 
